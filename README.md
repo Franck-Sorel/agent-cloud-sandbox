@@ -1,3 +1,3 @@
 # agent-cloud-sandbox
 
-Disposable target for end-to-end agent tests. Safe to ignore.
+This repository is a disposable target for end-to-end agent tests and is safe to ignore.
